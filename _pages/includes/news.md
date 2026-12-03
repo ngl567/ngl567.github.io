@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 One paper is accepted to AAAI 2027 ([MTRL](https://arxiv.org/abs/2511.02685))
 - *2026.06*: 🎉 One paper is accepted to ECCV 2026 ([CMCC-ReID](https://arxiv.org/abs/2604.02808))
 - *2026.05*: 🎉 One paper is accepted to ICML 2026 ([VPFA](https://arxiv.org/abs/2510.00936))
 - *2026.04*: 🎉 Two papers of Diffusion/LLM for Knowledge Graph Reasoning are released on Arxiv ([RADD](https://arxiv.org/abs/2604.25693) and [KGT](https://arxiv.org/abs/2602.22698))
