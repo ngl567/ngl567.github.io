@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: 🎉 One paper is accepted to ICLR 2027 ([OSFAL](https://openreview.net/pdf?id=3WJt45k8b3))
 - *2026.12*: 🎉 One paper is accepted to AAAI 2027 ([MTRL](https://arxiv.org/abs/2511.02685))
 - *2026.06*: 🎉 One paper is accepted to ECCV 2026 ([CMCC-ReID](https://arxiv.org/abs/2604.02808))
 - *2026.05*: 🎉 One paper is accepted to ICML 2026 ([VPFA](https://arxiv.org/abs/2510.00936))
